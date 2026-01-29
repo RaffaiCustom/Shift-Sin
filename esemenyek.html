@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><link rel="icon" type="image/png" href="https://i.imgur.com/Nc2Y23l.png">
+    <meta charset="UTF-8">
+    <title>Események - Shift&Sin Velocity Inc</title>
+    <style>
+        :root { --main-red: #ff0000; --dark-bg: rgba(10, 10, 10, 0.95); --border: #222222; }
+        
+        .hidden-event { display: none !important; }
+
+        body { 
+            background: #050505; color: white; font-family: 'Segoe UI', sans-serif; 
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://cdna.artstation.com/p/assets/images/images/094/954/036/large/bortnikova-xpsvebuvz-hccqm2d3ddm3vbn2-ra4pfgwqwwf2eej6jkc-5ys5qksxrmoxj6daqys0g-comgvsb0xvwoitdt178.webp?1767099800');
+            background-size: cover; background-attachment: fixed; text-align: center; padding: 40px 20px;
+        }
+
+        img.logo { height: 120px; margin-bottom: 10px; }
+        h1 { color: var(--main-red); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 40px; font-size: 2.5em; }
+        
+        .event-container { max-width: 900px; margin: 0 auto; text-align: left; min-height: 200px; }
+        
+        #no-event-msg {
+            background: var(--dark-bg);
+            border: 2px dashed #444;
+            padding: 40px;
+            text-align: center;
+            border-radius: 8px;
+            display: none;
+        }
+        #no-event-msg h2 { color: #888; margin: 0; font-size: 1.5em; text-transform: uppercase; }
+
+        .event-box { 
+            background: var(--dark-bg); border: 1px solid var(--border); border-radius: 4px; 
+            margin-bottom: 15px; overflow: hidden; backdrop-filter: blur(10px); transition: 0.3s;
+        }
+
+        .event-header { 
+            padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+            background: rgba(255, 0, 0, 0.05); font-weight: bold; border-left: 5px solid transparent;
+            font-size: 1.2em;
+        }
+
+        .event-box:hover .event-header { border-left-color: var(--main-red); background: rgba(255, 0, 0, 0.1); }
+        .event-content { padding: 30px; display: none; border-top: 1px solid var(--border); background: rgba(0,0,0,0.3); font-size: 1.1em; }
+        
+        .badge { padding: 6px 18px; border-radius: 3px; font-size: 12px; text-transform: uppercase; font-weight: 900; }
+        .upcoming { background: var(--main-red); color: white; box-shadow: 0 0 15px rgba(255,0,0,0.6); }
+        .past { background: #333; color: #888; }
+
+        .modern-back-btn {
+            display: inline-flex; align-items: center; gap: 10px; background: transparent; color: white; 
+            text-decoration: none; padding: 15px 35px; border: 2px solid var(--main-red); font-weight: bold; 
+            transition: 0.3s; margin-top: 40px; text-transform: uppercase; font-size: 1.1em;
+        }
+        .modern-back-btn:hover { background: var(--main-red); box-shadow: 0 0 25px rgba(255, 0, 0, 0.5); }
+    </style>
+</head>
+<body>
+    <img src="https://i.imgur.com/UQb5HHr.png" class="logo" alt="Logo">
+    <h1>Események & Szerver Rendezvények</h1>
+
+    <div class="event-container">
+        <div id="no-event-msg">
+            <h2>jelenleg nincs aktív esemény</h2>
+            <p style="color: #555; margin-top: 10px;">Nézz vissza később a legfrissebb rendezvényekért!</p>
+        </div>
+
+        <div class="event-box hidden-event">
+            <div class="event-header" onclick="toggleEvent(this)">
+                <span>🔥 NAGY SEBESSÉGŰ GYORSULÁSI VERSENY</span>
+                <span class="badge upcoming">KÖZELGŐ</span>
+            </div>
+            <div class="event-content">
+                <p><strong>Dátum:</strong> 2026. Január 25.</p>
+            </div>
+        </div>
+
+        <div class="event-box hidden-event">
+            <div class="event-header" onclick="toggleEvent(this)">
+                <span>💀 MAFFIA TALÁLKOZÓ</span>
+                <span class="badge past">LEZÁRULT</span>
+            </div>
+            <div class="event-content">
+                <p>Sikeresen lezajlott.</p>
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html" class="modern-back-btn">← VISSZA A KERESKEDÉSBE</a>
+
+    <script>
+        function toggleEvent(el) {
+            const content = el.nextElementSibling;
+            const isOpen = content.style.display === "block";
+            document.querySelectorAll('.event-content').forEach(c => c.style.display = "none");
+            if (!isOpen) { content.style.display = "block"; }
+        }
+
+        function checkEvents() {
+            const events = document.querySelectorAll('.event-box:not(.hidden-event)');
+            const msg = document.getElementById('no-event-msg');
+            if (events.length === 0) {
+                msg.style.display = 'block';
+            } else {
+                msg.style.display = 'none';
+            }
+        }
+
+        window.onload = checkEvents;
+    </script>
+</body>
+</html>

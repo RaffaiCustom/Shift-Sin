@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><link rel="icon" type="image/png" href="https://i.imgur.com/Nc2Y23l.png">
+    <meta charset="UTF-8">
+    <title>Kereskedőink - Shift&Sin Velocity Inc</title>
+    <style>
+        :root { 
+            --main-red: #ff0000; 
+            --dark-bg: rgba(10, 10, 10, 0.95); 
+            --border: #222222; 
+        }
+        
+        body { 
+            background: #050505; color: white; font-family: 'Segoe UI', sans-serif; 
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://cdna.artstation.com/p/assets/images/images/094/954/036/large/bortnikova-xpsvebuvz-hccqm2d3ddm3vbn2-ra4pfgwqwwf2eej6jkc-5ys5qksxrmoxj6daqys0g-comgvsb0xvwoitdt178.webp?1767099800');
+            background-size: cover; background-attachment: fixed; text-align: center; padding: 50px 20px;
+        }
+
+        h1 { color: var(--main-red); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 50px; text-shadow: 0 0 15px rgba(255,0,0,0.3); }
+        
+        .dealer-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+            gap: 25px; 
+            max-width: 1400px; 
+            margin: 0 auto; 
+        }
+
+        .dealer-card { 
+            background: var(--dark-bg); 
+            padding: 30px; 
+            border-radius: 5px; 
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--main-red);
+            backdrop-filter: blur(10px); 
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .dealer-card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 10px 30px rgba(255,0,0,0.2);
+            border-color: var(--main-red);
+        }
+
+        .dealer-name { color: white; font-size: 24px; font-weight: bold; margin-bottom: 5px; }
+        .dealer-rank { color: var(--main-red); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; font-weight: bold; }
+        
+        .dealer-info { width: 100%; text-align: left; margin-bottom: 25px; border-top: 1px solid #222; padding-top: 15px; }
+        .info-line { margin: 6px 0; color: #aaa; font-size: 14px; }
+        .info-line strong { color: #eee; }
+
+        .btn-forum {
+            width: 100%;
+            background: rgba(255, 0, 0, 0.05);
+            color: var(--main-red);
+            text-decoration: none;
+            padding: 10px 0;
+            border: 1px solid var(--main-red);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .btn-forum:hover {
+            background: var(--main-red);
+            color: white;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+        }
+
+        .modern-back-btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: transparent; color: white; text-decoration: none;
+            padding: 12px 40px; border: 1px solid var(--main-red); font-weight: bold;
+            text-transform: uppercase; transition: 0.3s; margin-top: 60px;
+        }
+        .modern-back-btn:hover { background: var(--main-red); box-shadow: 0 0 25px rgba(255, 0, 0, 0.5); }
+    </style>
+</head>
+<body>
+
+    <img src="https://i.imgur.com/UQb5HHr.png" style="height: 100px; margin-bottom: 20px;" alt="Logo">
+    <h1>Kereskedőink listája</h1>
+
+    <div class="dealer-grid">
+        <div class="dealer-card">
+            <div class="dealer-name">Raffai Mario Jimmy</div>
+            <div class="dealer-rank">Telepvezető</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Red-County Versenypálya</strong></div>
+                <div class="info-line">📞 Tel: <strong>--</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>H-V | 17:00 - 18:30</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/members/raffai.2744/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card">
+            <div class="dealer-name">Frenk Hilcington</div>
+            <div class="dealer-rank">Telepvezető Helyettes</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>ahol épp van</strong></div>
+                <div class="info-line">📞 Tel: <strong>--</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>Ritkán dolgozik!</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/members/ferenc.2760/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Mike "Viper" Johnson</div>
+            <div class="dealer-rank">Terepjáró Szakértő</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Las Venturas Offroad</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-7777</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>Hétvége | 10:00 - 20:00</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Dave Miller</div>
+            <div class="dealer-rank">Luxusautó Értékesítő</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Vinewood Showroom</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-1234</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>Rugalmas</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Elena Rodriguez</div>
+            <div class="dealer-rank">Használtautó Manager</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Dillimore Telep</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-4455</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>K-Szo | 12:00 - 20:00</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Thomas Shelby</div>
+            <div class="dealer-rank">Befektetési Tanácsadó</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Montgomery Office</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-6677</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>Bejelentkezésre</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Frank Castle</div>
+            <div class="dealer-rank">Biztonsági Értékesítő</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Bayside Port</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-0099</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>Éjszakai | 22:00 - 06:00</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Marco Rossi</div>
+            <div class="dealer-rank">Sportautó Specialista</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>LS Airport Showroom</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-8822</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>H-CS | 10:00 - 18:00</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+
+        <div class="dealer-card" style="display: none;">
+            <div class="dealer-name">Jessica Pierce</div>
+            <div class="dealer-rank">Ügyfélkapcsolati Referens</div>
+            <div class="dealer-info">
+                <div class="info-line">📍 Helyszín: <strong>Online / Központi</strong></div>
+                <div class="info-line">📞 Tel: <strong>3876-110-1111</strong></div>
+                <div class="info-line">🕒 Műszak: <strong>0-24 Elérhető</strong></div>
+            </div>
+            <a href="https://forum.westmta.com/" target="_blank" class="btn-forum">Fórum Profil</a>
+        </div>
+    </div>
+
+    <a href="index.html" class="modern-back-btn">← VISSZA A FŐOLDALRA</a>
+
+</body>
+</html>

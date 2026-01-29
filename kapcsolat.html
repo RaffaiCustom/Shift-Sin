@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kereskedő Infó - WestMTA Red Edition</title>
+    <style>
+        :root { 
+            --main-red: #ff0000; 
+            --dark-bg: rgba(10, 10, 10, 0.95); 
+            --border: #222222; 
+        }
+        
+        body { 
+            background: #050505; 
+            color: white; 
+            font-family: 'Segoe UI', sans-serif; 
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://cdna.artstation.com/p/assets/images/images/094/954/036/large/bortnikova-xpsvebuvz-hccqm2d3ddm3vbn2-ra4pfgwqwwf2eej6jkc-5ys5qksxrmoxj6daqys0g-comgvsb0xvwoitdt178.webp?1767099800');
+            background-size: cover; 
+            background-attachment: fixed; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+
+        .dealer-card { 
+            background: var(--dark-bg); 
+            padding: 40px; 
+            border-radius: 5px; 
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--main-red);
+            backdrop-filter: blur(15px); 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            text-align: center; 
+            width: 400px;
+            transition: 0.3s;
+        }
+
+        .dealer-card:hover {
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.15);
+            border-color: #333;
+        }
+
+        h2 { 
+            color: var(--main-red); 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+
+        .data-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--main-red);
+            padding: 15px;
+            margin: 12px 0;
+            text-align: left;
+            transition: 0.2s;
+        }
+
+        .data-box:hover {
+            background: rgba(255, 255, 255, 0.07);
+        }
+
+        .label { 
+            color: #666; 
+            font-size: 11px; 
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .value { 
+            display: block; 
+            font-size: 18px; 
+            font-weight: bold; 
+            margin-top: 5px; 
+            color: #eee;
+        }
+
+        .back-link { 
+            color: var(--main-red); 
+            text-decoration: none; 
+            display: inline-block; 
+            margin-top: 30px; 
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            border-bottom: 1px solid transparent;
+        }
+
+        .back-link:hover { 
+            letter-spacing: 2px;
+            border-bottom-color: var(--main-red);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dealer-card">
+        <img src="https://i.imgur.com/UQb5HHr.png" style="height: 60px; margin-bottom: 15px;" alt="Logo">
+        <h2>Kereskedő Infó</h2>
+        
+        <div class="data-box">
+            <span class="label">NÉV:</span>
+            <span class="value">Jack R. Dawson</span>
+        </div>
+        
+        <div class="data-box">
+            <span class="label">TELEFONSZÁM:</span>
+            <span class="value">3876-110-5521</span>
+        </div>
+        
+        <div class="data-box">
+            <span class="label">HELYSZÍN:</span>
+            <span class="value">Los Santos, Groove Street mögötti telep</span>
+        </div>
+
+        <a href="index.html" class="back-link">← Vissza a listához</a>
+    </div>
+
+</body>
+</html>

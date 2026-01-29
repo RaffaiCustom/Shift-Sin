@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><link rel="icon" type="image/png" href="https://i.imgur.com/Nc2Y23l.png">
+    <meta charset="UTF-8">
+    <title>Versenypálya - Shift&Sin Velocity Inc</title>
+    <style>
+        :root { --main-red: #ff0000; --dark-bg: rgba(10, 10, 10, 0.95); --border: #222222; }
+        
+        body { 
+            background: #050505; color: white; font-family: 'Segoe UI', sans-serif; 
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://cdna.artstation.com/p/assets/images/images/094/954/036/large/bortnikova-xpsvebuvz-hccqm2d3ddm3vbn2-ra4pfgwqwwf2eej6jkc-5ys5qksxrmoxj6daqys0g-comgvsb0xvwoitdt178.webp?1767099800');
+            background-size: cover; background-attachment: fixed; text-align: center; padding: 40px;
+        }
+
+        .track-card {
+            background: var(--dark-bg); border: 1px solid var(--border); border-radius: 5px;
+            max-width: 1000px; margin: 0 auto; padding: 40px; backdrop-filter: blur(15px);
+            border-top: 4px solid var(--main-red);
+        }
+
+        h1 { color: var(--main-red); font-size: 32px; letter-spacing: 2px; text-transform: uppercase; margin-top: 10px; }
+        
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 40px 0; }
+        
+        .stat-item { 
+            background: rgba(255,0,0,0.05); padding: 20px; border: 1px solid var(--border); 
+            border-bottom: 2px solid var(--main-red); transition: 0.3s;
+        }
+        
+        .stat-item:hover { background: rgba(255,0,0,0.1); transform: translateY(-3px); }
+        
+        .stat-item span { display: block; color: var(--main-red); font-size: 24px; font-weight: bold; margin-top: 5px; }
+        
+        /* Térkép doboz javítva */
+        .map-box { 
+            width: 100%; height: 450px; background: #000; border: 1px solid var(--border);
+            position: relative; overflow: hidden; margin: 20px 0; border-radius: 4px;
+        }
+
+        .map-box img { 
+            width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: 0.5s;
+        }
+
+        .map-box:hover img { opacity: 1; transform: scale(1.02); }
+
+        .record-list { text-align: left; margin-top: 30px; border-top: 1px solid var(--border); padding-top: 20px; }
+        
+        .record-row { 
+            display: flex; justify-content: space-between; padding: 15px; 
+            border-bottom: 1px solid #111; font-size: 1.1em;
+        }
+        
+        .record-row:hover { background: rgba(255,0,0,0.08); color: var(--main-red); }
+
+        .modern-back-btn {
+            display: inline-flex; align-items: center; gap: 10px; background: transparent; color: white; 
+            text-decoration: none; padding: 12px 30px; border: 1px solid var(--main-red); font-weight: bold; 
+            transition: 0.3s; margin-top: 30px; text-transform: uppercase;
+        }
+        
+        .modern-back-btn:hover { background: var(--main-red); box-shadow: 0 0 20px rgba(255, 0, 0, 0.4); }
+    </style>
+</head>
+<body>
+
+    <div class="track-card">
+        <img src="https://i.imgur.com/UQb5HHr.png" style="height: 80px;" alt="Logo">
+        <h1>Blueberry Race Track</h1>
+        
+        <div class="stats-grid">
+            <div class="stat-item">Hossz<span>xy KM</span></div>
+            <div class="stat-item">Kanyarok<span>yx DB</span></div>
+            <div class="stat-item">Szintkülönbség<span>yx M</span></div>
+            <div class="stat-item">Pályacsúcs<span>1:08.21</span></div>
+        </div>
+
+        <div class="map-box">
+            <img src="https://www.tripsavvy.com/thmb/wmqYR-PRLtGF4_zflqnKy8BeOr8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Nuerburgring-595569813df78cdc290e4a57.jpg" alt="Pálya térkép">
+        </div>
+
+        <div class="record-list">
+            <h3 style="color:var(--main-red); letter-spacing: 1px;">PÁLYAREKORDOK (TOP 3)</h3>
+            <div class="record-row"><span>1. Raffai Mario Jimmy (BMW X5)</span><strong>1:08.21</strong></div>
+            <div class="record-row"><span>2. Frenk Hilcington (Audi R8)</span><strong>1:09.55</strong></div>
+            <div class="record-row"><span>3. Mike Viper (Audi S8)</span><strong>2:10.12</strong></div>
+        </div>
+        
+        <a href="index.html" class="modern-back-btn">← VISSZA A FŐOLDALRA</a>
+    </div>
+
+</body>
+</html>
